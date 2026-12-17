@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AGMC Social Proposal</title><meta name="claude:search" content="A 29 slide pitch deck proposing social media management for three car brand accounts. Readers scroll or present it full screen, moving through strategy, content pillars, workflow, results and pricing. Dark ink and warm stone slides with thin type and a blue horizon line."><style>@font-face{font-family:'BMW Type Next';font-weight:200;font-display:block;src:url(fonts/00_b9a25c1d.woff2) format('woff2')}@font-face{font-family:'BMW Type Next';font-weight:300;font-display:block;src:url(fonts/01_593dcd97.woff2) format('woff2')}@font-face{font-family:'BMW Type Next';font-weight:400;font-display:block;src:url(fonts/02_a0c71314.woff2) format('woff2')}@font-face{font-family:'BMW Type Next';font-weight:700;font-display:block;src:url(fonts/03_7dcd2a82.woff2) format('woff2')}/* AGMC system: stone and ink 16:9 frames, BMW Type Next Thin and Light only. Signature devices: a thin blue horizon line, a running header and footer, and a progress rule along the bottom of every slide. 1cqw = 16px at 1600 wide. */
+:root{--ink:#0B0E13;--stone:#EAE7E1;--sand:#D9D3C8;--blue:#1C69D4;--blue2:#5B93E6;--f:'BMW Type Next','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#050608;color:#EEE}
+body{font-family:var(--f);font-weight:300;-webkit-font-smoothing:antialiased;padding:0 max(16px,env(safe-area-inset-left)) 48px}
+.topnav{position:sticky;top:0;z-index:5;max-width:1600px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:14px 0;background:#050608;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8C8F96}
+.topnav .brand{color:#EEE;font-weight:400;letter-spacing:.3em}
+.topnav .chs{display:flex;gap:18px;flex:1;overflow-x:auto;scrollbar-width:none}
+.topnav a{color:#8C8F96;text-decoration:none;white-space:nowrap}
+.topnav a span{margin-left:8px}
+.topnav a:hover,.topnav a.on{color:#EEE}
+.topnav a.on{box-shadow:0 1px 0 var(--blue2)}
+.topnav button{background:none;border:1px solid #2B2E35;color:#EEE;border-radius:2px;padding:7px 14px;font:inherit;letter-spacing:.14em;cursor:pointer}
+.topnav button:hover{border-color:var(--blue2)}
+@media (max-width:700px){.topnav a span{display:none}}
+.deck{max-width:1600px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.slide{position:relative;width:100%;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:var(--bg);color:var(--fg);scroll-margin-top:56px}
+.t-stone{--bg:var(--stone);--fg:#15171B;--fg2:rgba(21,23,27,.62);--line:rgba(21,23,27,.16);--card:#F4F2EE}
+.t-ink{--bg:var(--ink);--fg:#EEEDEA;--fg2:rgba(238,237,234,.6);--line:rgba(238,237,234,.14);--card:#131820}
+.t-mini{--bg:#FFFFFF;--fg:#111;--fg2:rgba(17,17,17,.6);--line:rgba(17,17,17,.13);--card:#F3F3F3}
+.t-moto{--bg:#17181A;--fg:#EEEDEA;--fg2:rgba(238,237,234,.6);--line:rgba(238,237,234,.14);--card:#202226}
+.run{position:absolute;left:4.5cqw;right:4.5cqw;display:flex;justify-content:space-between;font-size:.72cqw;letter-spacing:.16em;text-transform:uppercase;color:var(--fg2);font-weight:400;z-index:3;white-space:pre}
+header.run{top:2.6cqw}footer.run{bottom:2.4cqw}
+.run em{font-style:normal;margin-left:1.2cqw;opacity:.7}
+.prog{position:absolute;left:0;right:0;bottom:0;height:.22cqw;background:var(--line);z-index:3}
+.prog i{display:block;height:100%;background:var(--blue)}
+.body{position:absolute;inset:6.4cqw 4.5cqw 5.6cqw}
+.kick,.k{font-size:.78cqw;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--fg2)}
+.kick{display:flex;align-items:center;gap:1cqw;margin-bottom:1.4cqw}
+.kick::before{content:"";width:2.4cqw;height:1px;background:var(--blue)}
+h1,h2{font-weight:200;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:3.9cqw;max-width:62cqw}
+h2.xl{font-size:5.6cqw;max-width:52cqw}
+.sub{font-size:1.25cqw;line-height:1.45;color:var(--fg2);max-width:46cqw;margin-top:1.4cqw}
+.h{font-size:1.45cqw;font-weight:300;line-height:1.2;margin:.5cqw 0 .5cqw}
+p{font-size:1.02cqw;line-height:1.5;color:var(--fg2)}
+p.small,.small{font-size:.82cqw;color:var(--fg2)}
+.foot{position:absolute;bottom:0;left:0}
+i{font-style:normal;font-size:.9cqw;color:var(--blue2);font-weight:400;letter-spacing:.08em}
+.t-stone i,.t-mini i{color:var(--blue)}
+.ph{position:relative;overflow:hidden;background:#222}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.r43{aspect-ratio:4/3}.r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}
+.horizon{position:absolute;left:0;right:0;top:61.8%;height:1px;background:linear-gradient(90deg,transparent,var(--blue2) 20%,var(--blue2) 80%,transparent);opacity:.75;z-index:2}
+/* cover */
+.cover .body{inset:0}
+.cover-ph{position:absolute;inset:0}
+.cover-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,14,19,.92) 0%,rgba(11,14,19,.55) 45%,rgba(11,14,19,.1) 100%)}
+.cover-txt{position:absolute;left:4.5cqw;top:22cqw;z-index:3}
+.cover h1{font-size:13cqw;letter-spacing:-.01em;font-weight:200;margin:.4cqw 0 1.4cqw}
+.cover h1.thanks{font-size:8cqw}
+.cover .horizon{top:auto;bottom:13cqw}
+.cover-brands{display:flex;gap:2.4cqw;font-size:1.35cqw;font-weight:300}
+.cover-brands span+span::before{content:"";display:inline-block;width:.35cqw;height:.35cqw;border-radius:50%;background:var(--blue2);margin-right:2.4cqw;vertical-align:middle}
+.cover-place{margin-top:1.2cqw;font-size:.85cqw;letter-spacing:.16em;text-transform:uppercase;color:var(--fg2)}
+/* chapter */
+.chapter .body{inset:0}
+.ch-num{position:absolute;left:3.4cqw;top:4.2cqw;font-size:24cqw;font-weight:200;line-height:1;letter-spacing:-.04em;color:var(--fg);opacity:.08}
+.ch-txt{position:absolute;left:4.5cqw;bottom:10cqw;z-index:3}
+.ch-ph{position:absolute;right:0;top:0;bottom:0;width:38%}
+.chapter .horizon{top:auto;bottom:7cqw}
+/* toc */
+.split-l{position:absolute;left:0;top:0;width:34cqw}
+.toc{position:absolute;right:0;top:0;width:52cqw;list-style:none;border-top:1px solid var(--line)}
+.toc li{display:grid;grid-template-columns:5cqw 20cqw 1fr;align-items:baseline;padding:1.9cqw 0;border-bottom:1px solid var(--line)}
+.toc .n{color:var(--blue);font-size:1cqw;letter-spacing:.1em}
+.toc .t{font-size:2cqw;font-weight:200}
+.toc .d{font-size:1cqw;color:var(--fg2)}
+/* grids */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:5cqw;height:100%}
+.cols2.wide-r{grid-template-columns:.9fr 1.1fr}
+.cols2.eq{height:auto;margin-top:3cqw}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw;margin-top:3.4cqw}
+.cols3.num>div,.stack>div{border-top:1px solid var(--line);padding-top:1.4cqw}
+.cols3.num .h{font-size:2cqw;font-weight:200;margin:1.4cqw 0 1cqw}
+.cols3.pics .ph{margin-bottom:1.2cqw;aspect-ratio:16/10}
+.cols3.under{margin-top:3cqw}
+.cols3.under>div{border-top:1px solid var(--line);padding-top:1.2cqw}
+.cols3.under p{margin-top:.8cqw}
+.handles{line-height:2!important;color:var(--fg)!important}
+.handles span{display:inline-block;width:6.5cqw;color:var(--fg2);font-size:.8cqw;letter-spacing:.14em;text-transform:uppercase}
+.stack{display:flex;flex-direction:column;gap:1.8cqw;margin-top:2.4cqw}
+.stack.big{justify-content:center;margin:0}
+.stack.big .h{font-size:1.9cqw;font-weight:200}
+.cards3{display:flex;flex-direction:column;gap:1.2cqw;justify-content:center}
+.card{background:var(--card);padding:1.6cqw 1.8cqw}
+.card .h{font-size:1.6cqw;font-weight:200}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw;margin-top:2.6cqw}
+.stats b{display:block;font-size:6cqw;font-weight:200;letter-spacing:-.03em;line-height:1}
+.stats span{display:block;font-size:1cqw;color:var(--fg2);margin-top:.8cqw;max-width:22cqw;line-height:1.45}
+.half-ph{position:absolute;left:-4.5cqw;top:-6.4cqw;bottom:-5.6cqw;width:42%}
+.half-ph .fill,.pl-hero .fill{position:absolute;inset:0}
+.half-txt{position:absolute;left:46%;right:0;top:0}
+.voices q{display:block;margin-top:1cqw;font-size:1.3cqw;font-weight:200;quotes:none;color:var(--fg)}
+.voices .ph{margin-bottom:1.2cqw;aspect-ratio:16/9}
+.voices{margin-top:2.4cqw}
+.voices p{margin:0}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);margin-top:3.4cqw;border-top:1px solid var(--line)}
+.pillars>div{padding:1.6cqw 1.8cqw 0 0;border-right:1px solid var(--line);margin-right:1.8cqw}
+.pillars>div:last-child{border:0;margin:0}
+.pillars .h{font-size:2.6cqw;font-weight:200;margin:1.2cqw 0 .6cqw}
+.pillars p{margin-top:.8cqw}
+.layer{position:absolute;bottom:0;left:0;right:0;font-size:.95cqw;color:var(--fg2);border-top:1px solid var(--line);padding-top:1.2cqw}
+.layer span{color:var(--blue2);margin:0 .8cqw}
+/* pillar slides */
+.pl-hero{position:absolute;left:-4.5cqw;top:-6.4cqw;bottom:-5.6cqw;width:24%}
+.pl-body{position:absolute;left:24.5%;right:0;top:0;bottom:0;padding-left:1cqw}
+.pl-body h2{font-size:3.2cqw}
+.pcs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin-top:2cqw}
+.pc .ph{aspect-ratio:9/12;margin-bottom:1cqw}
+.pc .h{font-size:1.5cqw;margin:.2cqw 0}
+.pc p{font-size:.9cqw;margin-top:.5cqw}
+.outcome{margin-top:3cqw;font-size:1.6cqw;font-weight:200;line-height:1.35;max-width:36cqw}
+.outcome .k{margin-bottom:.8cqw}
+/* mix */
+.mixes{display:flex;flex-direction:column;gap:2cqw;justify-content:center}
+.mix{display:grid;grid-template-columns:9cqw auto 1fr;gap:1.6cqw;align-items:center;border-top:1px solid var(--line);padding-top:1.4cqw}
+.mix .h{font-size:1.4cqw;margin:0}
+.sqs{display:grid;grid-template-columns:repeat(6,1.9cqw);gap:.35cqw}
+.sq{display:inline-block;width:1.9cqw;height:1.9cqw}
+.mix ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.4cqw 1.4cqw;font-size:.9cqw}
+.mix li{display:flex;align-items:center;gap:.6cqw;color:var(--fg2)}
+.mix li .sq{width:.8cqw;height:.8cqw}
+.mix li b{font-weight:400;color:var(--fg);margin-left:auto}
+.mix li em{font-style:normal;width:2.6cqw;text-align:right}
+.s0{background:#1C69D4}.s1{background:#5B93E6}.s2{background:#A9C4EC}.s3{background:#E8E4DC}
+.note{margin-top:3cqw;max-width:36cqw;font-size:1.02cqw;line-height:1.5;color:var(--fg2)}
+.note .k{margin-bottom:.6cqw}
+.kpis{list-style:none;margin:1.2cqw 0 1.6cqw;border-top:1px solid var(--line)}
+.kpis li{display:grid;grid-template-columns:16cqw 1fr;padding:1.1cqw 0;border-bottom:1px solid var(--line);font-size:1cqw;color:var(--fg2)}
+.kpis b{font-weight:300;color:var(--fg);font-size:1.3cqw}
+/* workflow */
+.quarter{margin-top:2.2cqw;padding:1.1cqw 1.6cqw;border:1px solid var(--line);font-size:1.02cqw;color:var(--fg2)}
+.quarter b{font-weight:400;color:var(--fg);margin-right:1cqw;letter-spacing:.12em;text-transform:uppercase;font-size:.8cqw}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:3cqw;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:.45cqw;height:1px;background:var(--blue2)}
+.timeline li{position:relative;padding:2.2cqw 1.6cqw 0 0}
+.timeline li::before{content:"";position:absolute;top:0;left:0;width:.9cqw;height:.9cqw;border-radius:50%;background:var(--bg);border:1px solid var(--blue2)}
+.timeline .d{display:block;font-size:.8cqw;letter-spacing:.14em;text-transform:uppercase;color:var(--blue2)}
+.timeline .h{display:block;font-size:1.5cqw;font-weight:200;margin:.6cqw 0}
+.timeline p{font-size:.92cqw}
+table{border-collapse:collapse;width:100%}
+.roles{align-self:center}
+.roles th,.inv th,.metrics th{font-size:.78cqw;letter-spacing:.14em;text-transform:uppercase;font-weight:400;color:var(--fg2);text-align:left;padding:.8cqw 0;border-bottom:1px solid var(--line)}
+.roles td{padding:1.4cqw 1.4cqw 1.4cqw 0;border-bottom:1px solid var(--line);font-size:1.02cqw;color:var(--fg2);vertical-align:top}
+.roles td:first-child{font-size:1.3cqw;color:var(--fg);font-weight:300;width:36%}
+.roles td:last-child{font-size:1.3cqw;color:var(--fg);white-space:nowrap}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:4cqw;border-top:1px solid var(--line)}
+.phases>div{padding:1.8cqw 2cqw 0 0;margin-right:2cqw;border-right:1px solid var(--line)}
+.phases>div:last-child{border:0}
+.phases .d{font-size:.8cqw;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.phases .h{font-size:3cqw;font-weight:200;margin:1cqw 0 1.6cqw}
+.phases ul{list-style:none}
+.phases li{font-size:1.1cqw;color:var(--fg2);padding:.8cqw 0;border-top:1px solid var(--line)}
+/* results */
+.bignum{font-size:8cqw;font-weight:200;letter-spacing:-.03em;line-height:1;margin-top:2cqw}
+.bars{list-style:none;margin-top:2.4cqw}
+.bars li{display:grid;grid-template-columns:11cqw 1fr 5cqw;align-items:center;gap:1cqw;padding:.55cqw 0;font-size:.9cqw;color:var(--fg2)}
+.bars i{display:block;height:.5cqw;width:var(--w);background:var(--blue2)}
+.bars b{font-weight:300;color:var(--fg);text-align:right;font-size:1.1cqw}
+.metrics{margin-top:1cqw}
+.metrics td{padding:1.2cqw 0;border-bottom:1px solid var(--line);font-size:1.1cqw;vertical-align:top}
+.metrics td b{display:block;font-size:2.4cqw;font-weight:200}
+.metrics td span{font-size:.82cqw;color:var(--fg2)}
+.metrics+.small{margin-top:1.2cqw}
+.tps{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw;margin-top:2cqw}
+.tp .ph{aspect-ratio:4/4;margin-bottom:1cqw}
+.tp .h{font-size:1.4cqw;font-weight:200}
+.tp b{display:block;font-weight:400;font-size:.95cqw;color:var(--blue);margin-bottom:.4cqw}
+.tp p{font-size:.88cqw}
+/* scope */
+.scopes{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;margin-top:2cqw}
+.scope{background:var(--card);padding:1.4cqw 1.8cqw}
+.sh{font-size:1.7cqw;font-weight:200;padding-bottom:.8cqw;border-bottom:1px solid var(--line)}
+.scope ul{list-style:none}
+.scope li{display:grid;grid-template-columns:10cqw 1fr 3cqw;align-items:baseline;padding:.75cqw 0;border-bottom:1px solid var(--line)}
+.scope li .h{font-size:1.1cqw;margin:0}
+.scope li .p{font-size:.85cqw;color:var(--fg2)}
+.scope li b{font-size:1.7cqw;font-weight:200;text-align:right}
+.scope li.tot{border:0}
+.scope li.tot b{color:var(--blue)}
+.incl{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw;margin-top:1.8cqw}
+.incl .h{font-size:1.15cqw}
+.incl p{font-size:.88cqw}
+.inv{margin-top:1.4cqw}
+.inv th{text-align:right;padding:.5cqw .6cqw}
+.inv thead tr:first-child th{font-size:.95cqw;letter-spacing:.04em;text-transform:none;color:var(--fg);text-align:center;font-weight:300;border-bottom:1px solid var(--line)}
+.inv tr.sub th{font-size:.7cqw;text-align:right}
+.inv td{padding:.5cqw .6cqw;border-bottom:1px solid var(--line);font-size:.95cqw;text-align:right;color:var(--fg2)}
+.inv td:first-child{text-align:left;color:var(--fg);width:22%}
+.inv td[colspan]{text-align:center}
+.inv tr.tot td{color:var(--fg)}
+.inv tr.cost td{font-size:1.5cqw;font-weight:200;color:var(--fg);border-bottom:2px solid var(--blue);padding:.9cqw .6cqw}
+.inv tr.cost td:first-child{font-size:.9cqw;font-weight:300}
+.adhoc{display:grid;grid-template-columns:15cqw 1fr 1fr;gap:3cqw;margin-top:1.6cqw;align-items:start}
+.adhoc .k span{text-transform:none;letter-spacing:0;font-size:.85cqw;font-weight:300}
+.adhoc .h{font-size:1.15cqw;margin:0 0 .3cqw}
+.adhoc p{font-size:.86cqw}
+.adhoc b{display:block;font-size:1.6cqw;font-weight:200;margin-top:.3cqw}
+.inv~.foot{bottom:-1.6cqw}
+/* present mode */
+body.present{padding:0;overflow:hidden}
+body.present .topnav{display:none}
+body.present .deck{max-width:none;gap:0}
+body.present .slide{display:none;position:fixed;inset:0;margin:auto;width:min(100vw,177.78vh);height:auto}
+body.present .slide.cur{display:block}
+.chapter header.run span:last-child,.cover header.run span:last-child{visibility:hidden}
+.pl header.run{left:calc(24% + 1cqw)}.pl footer.run span:first-child{visibility:hidden}
+.cols3.num.big{margin-top:8cqw}.cols3.num.big .h{font-size:2.8cqw}.cols3.num.big p{font-size:1.2cqw}
+.timeline.big{margin-top:6cqw}.timeline.big .h{font-size:1.9cqw}.timeline.big p{font-size:1.02cqw}
+
+.gate{position:fixed;inset:0;z-index:50;background:var(--ink);display:flex;align-items:center;justify-content:center;color:#EEEDEA}
+.gate form{width:min(360px,86vw);display:flex;flex-direction:column;gap:18px}
+.gate .w{font-size:44px;font-weight:200;letter-spacing:-.01em}
+.gate label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(238,237,234,.6)}
+.gate input{font:300 18px var(--f);color:#EEEDEA;background:transparent;border:0;border-bottom:1px solid rgba(238,237,234,.3);padding:10px 0;outline:0}
+.gate input:focus{border-bottom-color:var(--blue2)}
+.gate button{align-self:flex-start;font:400 11px var(--f);letter-spacing:.16em;text-transform:uppercase;color:#EEEDEA;background:none;border:1px solid rgba(238,237,234,.3);padding:10px 18px;cursor:pointer}
+.gate .err{font-size:13px;color:#E88;min-height:18px}
+body.locked .topnav,body.locked .deck{visibility:hidden}
+</style></head><body class="locked"><div class="gate" id="gate"><form id="gf"><div class="w">AGMC</div><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" autofocus><div class="err" id="ge"></div><button>Enter</button></form></div>
+<nav class="topnav"><span class="brand">AGMC</span><span class="chs"><a href="#" data-go="01">01<span>Opening</span></a><a href="#" data-go="02">02<span>Content strategy</span></a><a href="#" data-go="03">03<span>Operating model</span></a><a href="#" data-go="04">04<span>Transition</span></a><a href="#" data-go="05">05<span>Results and scope</span></a></span><button id="present">Present</button></nav>
+<main class="deck"><section class="slide t-ink cover" id="s1">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span></span></header>
+<div class="body">
+<div class="ph cover-ph"><img alt="" src="images/06_eb45ca2b.webp" style="object-position:50% 60%"></div>
+<div class="cover-shade"></div>
+<div class="cover-txt">
+  <div class="kick">Social media proposal · December 2026</div>
+  <h1>AGMC</h1>
+  <div class="cover-brands"><span>BMW</span><span>MINI</span><span>BMW Motorrad</span></div>
+  <div class="cover-place">Dubai, Sharjah and the Northern Emirates</div>
+</div>
+<div class="horizon"></div>
+</div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">01 / 29</span></footer>
+<div class="prog"><i style="width:3.45%"></i></div></section><section class="slide t-stone " id="s2">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span></span></header>
+<div class="body"><div class="split-l"><div class="kick">Contents</div><h2>What follows.</h2></div>
+<ol class="toc"><li><span class="n">01</span><span class="t">Opening</span><span class="d">One team, from idea to feed</span></li><li><span class="n">02</span><span class="t">Content strategy</span><span class="d">Objectives, voice, pillars and mix</span></li><li><span class="n">03</span><span class="t">Operating model</span><span class="d">How a month runs</span></li><li><span class="n">04</span><span class="t">Transition</span><span class="d">A handover with no gap</span></li><li><span class="n">05</span><span class="t">Results and scope</span><span class="d">Proof it works, and what is included</span></li></ol></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">02 / 29</span></footer>
+<div class="prog"><i style="width:6.90%"></i></div></section><section class="slide t-ink chapter" id="s3" data-ch="0">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>01  Opening</span></header>
+<div class="body"><div class="ch-num">01</div>
+<div class="ch-txt"><div class="kick">Opening</div><h2 class="xl">One team, from idea to feed.</h2></div>
+<div class="ph ch-ph"><img alt="" src="images/17_e80b904e.webp" style="object-position:center"></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">03 / 29</span></footer>
+<div class="prog"><i style="width:10.34%"></i></div></section><section class="slide t-stone " id="s4">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>01  Opening</span></header>
+<div class="body"><div class="cols2">
+<div><div class="kick">Why we are here</div><h2>We already know these brands.</h2><p class="sub">Serviceplan Middle East has made work for BMW, MINI and BMW Motorrad at AGMC. Today social sits apart from it. The brands deserve one team that owns the full journey, from idea to post to conversation.</p></div>
+<div class="cards3">
+ <div class="card"><div class="k">BMW Motorrad AGMC</div><div class="h">Throttle Therapy</div><p>Ten second films that reframe riding as a digital detox, for riders in the UAE and Saudi Arabia.</p></div>
+ <div class="card"><div class="k">BMW AGMC</div><div class="h">A fragrant tribute to UAE heritage</div><p>A crafted piece for UAE National Day, rooted in local culture.</p></div>
+ <div class="card"><div class="k">MINI AGMC</div><div class="h">Artist roofs</div><p>UAE artists each paint a MINI roof as a love letter to the country, for Eid Al Etihad 2026.</p></div>
+</div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">04 / 29</span></footer>
+<div class="prog"><i style="width:13.79%"></i></div></section><section class="slide t-ink " id="s5">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>01  Opening</span></header>
+<div class="body"><div class="kick">Our understanding</div><h2>Fifty years on the roads of the Emirates.</h2>
+<div class="stats">
+ <div><b>1976</b><span>Founded, with 50 years as the BMW Group partner in 2026</span></div>
+ <div><b>3</b><span>Brands in scope: BMW, MINI and BMW Motorrad</span></div>
+ <div><b>2</b><span>Cities at the heart of it: Dubai and Sharjah, with the Northern Emirates</span></div>
+</div>
+<div class="cols3 under">
+ <div><div class="k">The showrooms</div><p>Sheikh Zayed Road, the flagship reopened in 2024. Dubai Motor City. The new Sharjah showroom, with BMW, MINI and Motorrad under one roof.</p></div>
+ <div><div class="k">The accounts</div><p class="handles"><span>BMW</span>@bmw_agmc<br><span>MINI</span>@mini_agmc<br><span>Motorrad</span>@motorrad_agmc</p></div>
+ <div><div class="k">What we believe you want</div><p>Three accounts that each sound like their brand and all sound like AGMC. Social that looks like the campaigns. Content that brings people into the showrooms.</p></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">05 / 29</span></footer>
+<div class="prog"><i style="width:17.24%"></i></div></section><section class="slide t-ink chapter" id="s6" data-ch="1">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="ch-num">02</div>
+<div class="ch-txt"><div class="kick">Content strategy</div><h2 class="xl">Built for Dubai. At home in Sharjah.</h2></div>
+<div class="ph ch-ph"><img alt="" src="images/16_e58e2a58.webp" style="object-position:center"></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">06 / 29</span></footer>
+<div class="prog"><i style="width:20.69%"></i></div></section><section class="slide t-stone " id="s7">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="kick">Objectives</div><h2>What every post works towards.</h2>
+<div class="cols3 num big">
+ <div><i>01</i><div class="h">Build the brands</div><p>BMW and MINI brand building comes first. Every post adds to how people in the Emirates see the brands.</p></div>
+ <div><i>02</i><div class="h">Open the doors</div><p>Showrooms can feel hard to walk into. We show the people inside them: human, easy to talk to, with no fear of speaking to sales.</p></div>
+ <div><i>03</i><div class="h">Two cities, one house</div><p>Dubai moves fast and Sharjah runs on family and community. Each gets its own stories, under one AGMC look.</p></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">07 / 29</span></footer>
+<div class="prog"><i style="width:24.14%"></i></div></section><section class="slide t-ink " id="s8">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="kick">What you can expect</div><h2>Three things the accounts gain, every month.</h2>
+<div class="cols3 pics">
+ <div><div class="ph r43"><img alt="" src="images/15_801c59e7.webp" style="object-position:center"></div><i>01</i><div class="h">On ground content</div><p>Our team shoots at the showrooms and across Dubai and Sharjah, with real people and real cars.</p></div>
+ <div><div class="ph r43"><img alt="" src="images/18_0bed86c2.webp" style="object-position:50% 55%"></div><i>02</i><div class="h">Social first video</div><p>Reels and short videos made for the platform from the first frame, not cut down from something else.</p></div>
+ <div><div class="ph r43"><img alt="" src="images/14_8afe9cfe.webp" style="object-position:50% 60%"></div><i>03</i><div class="h">One cohesive look</div><p>A consistent look across every account, so each post is recognisably AGMC.</p></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">08 / 29</span></footer>
+<div class="prog"><i style="width:27.59%"></i></div></section><section class="slide t-stone " id="s9">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="half-ph"><div class="ph fill"><img alt="" src="images/12_10105415.webp" style="object-position:center"></div></div>
+<div class="half-txt"><div class="kick">Campaigns, social first</div><h2>A campaign lives on social too.</h2>
+<div class="stack">
+ <div><i>01</i><div class="h">The same look as the feed</div><p>Campaign visuals share the art direction of the page, so the grid holds together when a campaign lands.</p></div>
+ <div><i>02</i><div class="h">A social cut of every campaign</div><p>Reels, stories and carousels made for the platform from day one, not resized from print.</p></div>
+</div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">09 / 29</span></footer>
+<div class="prog"><i style="width:31.03%"></i></div></section><section class="slide t-stone " id="s10">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="kick">Tone of voice</div><h2>One house, three voices.</h2><p class="sub">Every post is recognisably its brand, and unmistakably AGMC.</p>
+<div class="cols3 voices">
+ <div><div class="ph r11"><img alt="" src="images/21_54dd11c5.webp" style="object-position:50% 70%"></div><div class="k">BMW</div><div class="h">Assured</div><p>Calm confidence. Says less, shows more.</p><q>Hatta at sunrise. The long way round.</q></div>
+ <div class="v-mini"><div class="ph r11"><img alt="" src="images/19_9aaf9091.webp" style="object-position:center"></div><div class="k">MINI</div><div class="h">Playful</div><p>Quick, warm, a little cheeky. City first.</p><q>Parking at City Walk? Easy. Leaving? Harder.</q></div>
+ <div><div class="ph r11"><img alt="" src="images/20_90ace327.webp" style="object-position:center"></div><div class="k">BMW Motorrad</div><div class="h">Free</div><p>Open air, earned miles. Rider to rider.</p><q>Jebel Jais. Sunrise. Worth every switchback.</q></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">10 / 29</span></footer>
+<div class="prog"><i style="width:34.48%"></i></div></section><section class="slide t-ink " id="s11">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="kick">Content pillars</div><h2>Four pillars, across three brands.</h2><p class="sub">One structure keeps planning simple. Each brand plays it in its own voice, and Motorrad adapts it to riding.</p>
+<div class="pillars">
+ <div><i>01</i><div class="h">Drive</div><div class="k">Driving pleasure</div><p>Anything car related: the drive, the design and the details.</p></div>
+ <div><i>02</i><div class="h">Perform</div><div class="k">Pure performance</div><p>BMW M for BMW, JCW for MINI. For Motorrad it becomes Ride.</p></div>
+ <div><i>03</i><div class="h">Belong</div><div class="k">Lifestyle and community</div><p>Culture, owners, community drives and the life around the badge.</p></div>
+ <div><i>04</i><div class="h">Trust</div><div class="k">Aftersales and the showroom</div><p>Servicing, genuine parts and accessories, with the people of AGMC on top.</p></div>
+</div>
+<div class="layer">Built from BMW, MINI and BMW Motorrad Middle East <span>+</span> the AGMC layer: Dubai, Sharjah and the people in the showrooms</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">11 / 29</span></footer>
+<div class="prog"><i style="width:37.93%"></i></div></section><section class="slide t-ink pl" id="s12">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="pl-hero"><div class="ph fill"><img alt="" src="images/06_eb45ca2b.webp" style="object-position:center"></div></div>
+<div class="pl-body"><div class="kick">Pillars · BMW</div><h2>At home on Sheikh Zayed Road.</h2><div class="pcs"><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/22_9fb42376.jpg" src="video/23_8cff3740.mp4"></video></div><div class="h">Drive</div><div class="k">Sheer driving pleasure</div><p>The drive, the design and the roads that make every model worth getting into.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/24_62e49749.jpg" src="video/25_6b9e5305.mp4"></video></div><div class="h">Perform</div><div class="k">BMW M</div><p>Speed, power and precision. M models, track days at Dubai Autodrome and the engineering behind them.</p></div><div class="pc"><div class="ph "><img alt="" src="images/26_0648fe4d.webp" style="object-position:center"></div><div class="h">Belong</div><div class="k">Lifestyle and community</div><p>Owners, culture, community drives and the life around the badge.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/27_b40f8fff.jpg" src="video/28_8a7ed2a1.mp4"></video></div><div class="h">Trust</div><div class="k">Aftersales and the showroom</div><p>Servicing, genuine parts and accessories at the core. On top, the showroom team on camera, so walking in feels familiar.</p></div></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">12 / 29</span></footer>
+<div class="prog"><i style="width:41.38%"></i></div></section><section class="slide t-mini pl" id="s13">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="pl-hero"><div class="ph fill"><img alt="" src="images/29_2cc4ee0e.webp" style="object-position:center"></div></div>
+<div class="pl-body"><div class="kick">Pillars · MINI</div><h2>Small car, big city.</h2><div class="pcs"><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/30_b4693121.jpg" src="video/31_d7b0dc3a.mp4"></video></div><div class="h">Drive</div><div class="k">The go kart feeling</div><p>The drive, the design and the small details that make it a MINI.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/32_348c5ca1.jpg" src="video/33_90b8d4d8.mp4"></video></div><div class="h">Perform</div><div class="k">John Cooper Works</div><p>MINI with the volume up. JCW models and track days.</p></div><div class="pc"><div class="ph "><img alt="" src="images/34_bd364f27.webp" style="object-position:center"></div><div class="h">Belong</div><div class="k">#TheMINIThingsDXB</div><p>Owners share the hidden gems of their city, from Dubai to Sharjah.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/35_5b94e7f0.jpg" src="video/36_9aa25477.mp4"></video></div><div class="h">Trust</div><div class="k">Aftersales and the showroom</div><p>Servicing, genuine parts and accessories at the core. On top, the showroom team on camera, so walking in feels familiar.</p></div></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">13 / 29</span></footer>
+<div class="prog"><i style="width:44.83%"></i></div></section><section class="slide t-moto pl" id="s14">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="pl-hero"><div class="ph fill"><img alt="" src="images/37_71b9d737.webp" style="object-position:center"></div></div>
+<div class="pl-body"><div class="kick">Pillars · BMW Motorrad</div><h2>Earned miles.</h2><div class="pcs"><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/38_08c83b83.jpg" src="video/39_1f2b52d5.mp4"></video></div><div class="h">Ride</div><div class="k">Rider to rider</div><p>Riding and performance in one pillar: the road, the machines and the gear.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/40_838450a1.jpg" src="video/41_b2ce0d79.mp4"></video></div><div class="h">Riders</div><div class="k">Their stories, our feed</div><p>Curated content from real riders across the Emirates, credited and shared.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/42_ebd6bea2.jpg" src="video/43_aa1d28f9.mp4"></video></div><div class="h">Belong</div><div class="k">Lifestyle and community</div><p>Group rides, community rides and the culture around the bike.</p></div><div class="pc"><div class="ph vid "><video muted loop playsinline autoplay preload="metadata" poster="images/44_2688fd4e.jpg" src="video/45_63126254.mp4"></video></div><div class="h">Trust</div><div class="k">Aftersales and the showroom</div><p>Servicing, genuine parts, gear and accessories, with the people behind the counter.</p></div></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">14 / 29</span></footer>
+<div class="prog"><i style="width:48.28%"></i></div></section><section class="slide t-stone " id="s15">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="cols2">
+<div><div class="kick">Trust, in practice</div><h2>The people only AGMC has.</h2><p class="sub">Regional accounts can show the cars. Only AGMC can show the people who sell, deliver and look after them, from Sheikh Zayed Road to Sharjah.</p>
+<div class="outcome"><div class="k">The outcome</div>Customers walk in already knowing a face, and asking for someone by name.</div></div>
+<div class="stack big">
+ <div><i>01</i><div class="h">Meet your advisor</div><p>Short intro reels with each sales advisor: who they are, what they drive, what they love about the brand.</p></div>
+ <div><i>02</i><div class="h">Ask the advisor</div><p>Real questions from comments and DMs, answered on camera by the people who answer them in the showroom.</p></div>
+ <div><i>03</i><div class="h">Behind the showroom</div><p>A handover, a first drive, a delivery day. The moments only a showroom team gets to see.</p></div>
+</div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">15 / 29</span></footer>
+<div class="prog"><i style="width:51.72%"></i></div></section><section class="slide t-ink " id="s16">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="cols2 wide-r">
+<div><div class="kick">Content mix</div><h2>Twelve posts a month, by pillar.</h2><p class="sub">Each square is one feed post. Trust gets a quarter of every feed, because only AGMC can make it.</p>
+<div class="note"><div class="k">Shaped by social listening</div>The mix is where we start. Each monthly report shows what the audience responds to, and next month follows it.</div></div>
+<div class="mixes"><div class="mix"><div class="h">BMW</div><div class="sqs"><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s1"></span><span class="sq s1"></span><span class="sq s1"></span><span class="sq s2"></span><span class="sq s2"></span><span class="sq s3"></span><span class="sq s3"></span><span class="sq s3"></span></div><ul><li><span class="sq s0"></span>Drive<b>4</b><em>33%</em></li><li><span class="sq s1"></span>Perform<b>3</b><em>25%</em></li><li><span class="sq s2"></span>Belong<b>2</b><em>17%</em></li><li><span class="sq s3"></span>Trust<b>3</b><em>25%</em></li></ul></div><div class="mix"><div class="h">MINI</div><div class="sqs"><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s1"></span><span class="sq s1"></span><span class="sq s2"></span><span class="sq s2"></span><span class="sq s2"></span><span class="sq s3"></span><span class="sq s3"></span><span class="sq s3"></span></div><ul><li><span class="sq s0"></span>Drive<b>4</b><em>33%</em></li><li><span class="sq s1"></span>Perform<b>2</b><em>17%</em></li><li><span class="sq s2"></span>Belong<b>3</b><em>25%</em></li><li><span class="sq s3"></span>Trust<b>3</b><em>25%</em></li></ul></div><div class="mix"><div class="h">BMW Motorrad</div><div class="sqs"><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s0"></span><span class="sq s1"></span><span class="sq s1"></span><span class="sq s1"></span><span class="sq s2"></span><span class="sq s2"></span><span class="sq s3"></span><span class="sq s3"></span><span class="sq s3"></span></div><ul><li><span class="sq s0"></span>Ride<b>4</b><em>33%</em></li><li><span class="sq s1"></span>Riders<b>3</b><em>25%</em></li><li><span class="sq s2"></span>Belong<b>2</b><em>17%</em></li><li><span class="sq s3"></span>Trust<b>3</b><em>25%</em></li></ul></div></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">16 / 29</span></footer>
+<div class="prog"><i style="width:55.17%"></i></div></section><section class="slide t-stone " id="s17">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>02  Content strategy</span></header>
+<div class="body"><div class="kick">Beyond the feed</div><h2>The conversation, not only the post.</h2>
+<div class="cols2 eq">
+<div class="stack">
+ <div><div class="h">Community management</div><p>Comments, DMs and enquiries answered in English and Arabic, with leads passed to the right showroom.</p></div>
+ <div><div class="h">Seasonal moments</div><p>Ramadan, Eid, UAE National Day and Dubai Shopping Festival built into the calendar.</p></div>
+ <div><div class="h">Influencer partnerships</div><p>Brought in when a launch or a moment needs a wider voice.</p></div>
+</div>
+<div><div class="k">How we measure it</div>
+<ol class="kpis"><li><b>Follower growth</b>Per account, month on month</li><li><b>Engagement rate</b>Likes, shares, saves and comments</li><li><b>Reach and impressions</b>Across all three accounts</li><li><b>Website traffic</b>Visits from social to the AGMC sites</li></ol>
+<p class="small">A monthly report with insights, social listening and recommendations for the month ahead.</p></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">17 / 29</span></footer>
+<div class="prog"><i style="width:58.62%"></i></div></section><section class="slide t-stone chapter" id="s18" data-ch="2">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>03  Operating model</span></header>
+<div class="body"><div class="ch-num">03</div>
+<div class="ch-txt"><div class="kick">Operating model</div><h2 class="xl">A month that runs like clockwork.</h2></div>
+<div class="ph ch-ph"><img alt="" src="images/15_801c59e7.webp" style="object-position:center"></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">18 / 29</span></footer>
+<div class="prog"><i style="width:62.07%"></i></div></section><section class="slide t-ink " id="s19">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>03  Operating model</span></header>
+<div class="body"><div class="kick">Monthly workflow</div><h2>From plan to report, in one cycle.</h2>
+<div class="quarter"><b>Every quarter</b> Focus models agreed with AGMC set the priorities for the three months ahead.</div>
+<ol class="timeline big"><li><span class="d">Day 1 to 7</span><span class="h">First submission</span><p>Base calendar and shoot concepts, built around the quarter's focus models</p></li><li><span class="d">Day 10 to 18</span><span class="h">Production</span><p>Once concepts are approved: shoots and edits</p></li><li><span class="d">Day 19</span><span class="h">Final submission</span><p>Full calendar with finished content, in one review link</p></li><li><span class="d">Day 22 to 26</span><span class="h">Approvals</span><p>Two rounds, consolidated feedback</p></li><li><span class="d">The 1st</span><span class="h">Scheduling</span><p>The month goes live, with community management running</p></li><li><span class="d">Day 5, next month</span><span class="h">Reporting</span><p>Results, social listening and what changes</p></li></ol>
+<p class="small foot">To be finalised after approval.</p></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">19 / 29</span></footer>
+<div class="prog"><i style="width:65.52%"></i></div></section><section class="slide t-stone " id="s20">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>03  Operating model</span></header>
+<div class="body"><div class="cols2">
+<div><div class="kick">Approvals and roles</div><h2>Two rounds, clear owners.</h2>
+<div class="stack"><div><i>1</i><div class="h">Round one</div><p>The full month, one consolidated set of comments, through the Serviceplan Social Media Lead.</p></div>
+<div><i>2</i><div class="h">Round two</div><p>Final tweaks only, then locked and scheduled.</p></div></div></div>
+<table class="roles"><thead><tr><th>Who</th><th>Reviews</th><th>Turnaround</th></tr></thead><tbody>
+<tr><td>AGMC marketing</td><td>Final approval, offers and priorities</td><td>48h</td></tr>
+<tr><td>Serviceplan Social Media Lead</td><td>Your single point of contact: consolidates feedback, owns quality and timeline</td><td>24h</td></tr>
+<tr><td>BMW Group regional office</td><td>Brand compliance where required</td><td>As agreed</td></tr>
+</tbody></table></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">20 / 29</span></footer>
+<div class="prog"><i style="width:68.97%"></i></div></section><section class="slide t-ink chapter" id="s21" data-ch="3">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>04  Transition</span></header>
+<div class="body"><div class="ch-num">04</div>
+<div class="ch-txt"><div class="kick">Transition</div><h2 class="xl">A handover with no gap in the feed.</h2></div>
+<div class="ph ch-ph"><img alt="" src="images/13_03ae5133.webp" style="object-position:center"></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">21 / 29</span></footer>
+<div class="prog"><i style="width:72.41%"></i></div></section><section class="slide t-stone " id="s22">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>04  Transition</span></header>
+<div class="body"><div class="kick">Transition plan</div><h2>Three phases, two months at most.</h2>
+<div class="phases">
+ <div><span class="d">Weeks 1 to 2</span><div class="h">Handover</div><ul><li>Access to all accounts</li><li>Assets and brand guidelines</li><li>Current calendar kept running</li></ul></div>
+ <div><span class="d">Weeks 3 to 4</span><div class="h">Lead</div><ul><li>New pillars and voice live</li><li>Full workflow in place</li><li>First new formats published</li></ul></div>
+ <div><span class="d">Month 2</span><div class="h">Optimise</div><ul><li>First monthly report</li><li>Mix tuned on data</li><li>Fully settled</li></ul></div>
+</div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">22 / 29</span></footer>
+<div class="prog"><i style="width:75.86%"></i></div></section><section class="slide t-ink chapter" id="s23" data-ch="4">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="ch-num">05</div>
+<div class="ch-txt"><div class="kick">Results and scope</div><h2 class="xl">What it delivers, and what is included.</h2></div>
+<div class="ph ch-ph"><img alt="" src="images/46_aaa990d8.webp" style="object-position:center"></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">23 / 29</span></footer>
+<div class="prog"><i style="width:79.31%"></i></div></section><section class="slide t-ink " id="s24">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="cols2 wide-r">
+<div><div class="kick">Results</div><h2>Working with us works.</h2>
+<div class="bignum">+15,183</div><p class="sub">Instagram followers added across BMW Middle East, BMW M and MINI Middle East, in less than three months.</p>
+<ul class="bars"><li><span>BMW M Middle East</span><i style="--w:100%"></i><b>+9,230</b></li><li><span>BMW Middle East</span><i style="--w:55%"></i><b>+5,095</b></li><li><span>MINI Middle East</span><i style="--w:9.3%"></i><b>+858</b></li></ul></div>
+<div><table class="metrics"><thead><tr><th></th><th>BMW and BMW M</th><th>MINI</th></tr></thead><tbody>
+<tr><td>Organic views</td><td><b>+79%</b><span>1.34M, from 749,050</span></td><td><b>+66%</b><span>202,856, from 122,277</span></td></tr>
+<tr><td>Interactions</td><td><b>+21%</b><span>73,503, from 60,592</span></td><td><b>+47%</b><span>5,668, from 3,845</span></td></tr>
+<tr><td>Story views</td><td><b>+551%</b><span>230,610, from 35,440</span></td><td><b>+19%</b><span>15,341, from 12,871</span></td></tr>
+<tr><td>Comments</td><td><b>+59%</b><span>805, from 505</span></td><td><b>+178%</b><span>114, from 41</span></td></tr></tbody></table>
+<p class="small">Instagram, organic only, no boosted posts. 86 days from 7 July against the 86 days before. Source: Emplifi, 15 October 2026.</p></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">24 / 29</span></footer>
+<div class="prog"><i style="width:82.76%"></i></div></section><section class="slide t-stone " id="s25">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="kick">Most loved content</div><h2>The posts people loved most.</h2><p class="sub">Top performers from BMW M and MINI Middle East, July to September 2026. All organic.</p><div class="tps"><div class="tp"><div class="ph r45"><img alt="" src="images/46_aaa990d8.webp" style="object-position:center"></div><div class="k">@bmwmmiddleeast · carousel</div><div class="h">Who is riding shotgun?</div><b>3,424 interactions · 596 shares</b><p>A tag a friend prompt for the long weekend. Our most shared post this year.</p></div><div class="tp"><div class="ph r45"><img alt="" src="images/47_c988731e.webp" style="object-position:center"></div><div class="k">@bmwmmiddleeast · photo</div><div class="h">Show us your M</div><b>764 shares</b><p>Instagram photo comments, used the day they launched. 111 owners replied with their cars.</p></div><div class="tp"><div class="ph r45"><img alt="" src="images/48_109bcf3e.webp" style="object-position:center"></div><div class="k">@mini_middleeast · photo</div><div class="h">The showroom candid</div><b>7,257 reach</b><p>A trend shot inside the showroom. Trust content at work.</p></div><div class="tp"><div class="ph r45"><img alt="" src="images/49_fa77abe5.webp" style="object-position:center"></div><div class="k">@mini_middleeast · photo</div><div class="h">One emoji</div><b>887 Facebook interactions</b><p>A convertible, palms and no caption.</p></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">25 / 29</span></footer>
+<div class="prog"><i style="width:86.21%"></i></div></section><section class="slide t-stone " id="s26">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="kick">Scope of work · BMW</div><h2>BMW, two options.</h2><p class="sub">Per month. The same rhythm in both; Gold puts more of it into original content.</p>
+<div class="scopes"><div class="scope"><div class="sh"><span>BMW Silver</span></div><ul><li><span class="h">Static posts</span><span class="p">From existing brand and product assets</span><b>7</b></li><li><span class="h">Video posts</span><span class="p">Edited from existing footage and assets</span><b>4</b></li><li><span class="h">AGMC Originals</span><span class="p">New content from our own shoots or AI creation</span><b>1</b></li><li class="tot"><span class="h">Feed posts a month</span><span class="p"></span><b>12</b></li></ul></div><div class="scope"><div class="sh"><span>BMW Gold</span></div><ul><li><span class="h">Static posts</span><span class="p">From existing brand and product assets</span><b>2</b></li><li><span class="h">Video posts</span><span class="p">Edited from existing footage and assets</span><b>2</b></li><li><span class="h">AGMC Originals</span><span class="p">New content from our own shoots or AI creation</span><b>8</b></li><li class="tot"><span class="h">Feed posts a month</span><span class="p"></span><b>12</b></li></ul></div></div><div class="incl"><div><div class="h">Community management</div><p>Always on. Two daily sweeps in working hours, plus events and weekends on request.</p></div><div><div class="h">Monthly report</div><p>Insights, analysis, recommendations and next steps, two weeks after month end.</p></div><div><div class="h">Annual strategy</div><p>One strategy for the year, reviewed with AGMC.</p></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">26 / 29</span></footer>
+<div class="prog"><i style="width:89.66%"></i></div></section><section class="slide t-stone " id="s27">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="kick">Scope of work · MINI and BMW Motorrad</div><h2>MINI and BMW Motorrad.</h2><p class="sub">Per brand, per month.</p>
+<div class="scopes"><div class="scope"><div class="sh"><span>MINI</span></div><ul><li><span class="h">Static posts</span><span class="p">From existing brand and product assets</span><b>7</b></li><li><span class="h">Video posts</span><span class="p">Edited from existing footage and assets</span><b>4</b></li><li><span class="h">AGMC Originals</span><span class="p">New content from our own shoots or AI creation</span><b>1</b></li><li class="tot"><span class="h">Feed posts a month</span><span class="p"></span><b>12</b></li></ul></div><div class="scope"><div class="sh"><span>BMW Motorrad</span></div><ul><li><span class="h">Static posts</span><span class="p">From existing brand and product assets</span><b>8</b></li><li><span class="h">Video posts</span><span class="p">Edited from existing footage and assets</span><b>4</b></li><li><span class="h">AGMC Originals</span><span class="p">New content from our own shoots or AI creation</span><b>0</b></li><li class="tot"><span class="h">Feed posts a month</span><span class="p"></span><b>12</b></li></ul></div></div><div class="incl"><div><div class="h">Community management</div><p>Always on. Two daily sweeps in working hours, plus events and weekends on request.</p></div><div><div class="h">Monthly report</div><p>Insights, analysis, recommendations and next steps, two weeks after month end.</p></div><div><div class="h">Annual strategy</div><p>One strategy for the year, reviewed with AGMC.</p></div></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">27 / 29</span></footer>
+<div class="prog"><i style="width:93.10%"></i></div></section><section class="slide t-stone " id="s28">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span>05  Results and scope</span></header>
+<div class="body"><div class="kick">Investment</div><h2>Monthly retainer.</h2>
+<table class="inv"><thead><tr><th></th><th colspan="2">BMW Silver</th><th colspan="2">BMW Gold</th><th colspan="2">MINI</th><th colspan="2">BMW Motorrad</th></tr>
+<tr class="sub"><th></th><th>Month</th><th>Annual</th><th>Month</th><th>Annual</th><th>Month</th><th>Annual</th><th>Month</th><th>Annual</th></tr></thead><tbody>
+<tr><td>Strategy</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Static posts (existing assets)</td><td>7</td><td>84</td><td>2</td><td>24</td><td>7</td><td>84</td><td>8</td><td>96</td></tr>
+<tr><td>Video posts (existing assets)</td><td>4</td><td>48</td><td>2</td><td>24</td><td>4</td><td>48</td><td>4</td><td>48</td></tr>
+<tr><td>AGMC Originals</td><td>1</td><td>12</td><td>8</td><td>96</td><td>1</td><td>12</td><td>0</td><td>0</td></tr>
+<tr class="tot"><td>Total content pieces</td><td>12</td><td>144</td><td>12</td><td>144</td><td>12</td><td>144</td><td>12</td><td>144</td></tr>
+<tr><td>Reporting</td><td>1</td><td>12</td><td>1</td><td>12</td><td>1</td><td>12</td><td>1</td><td>12</td></tr>
+<tr><td>Community management</td><td colspan="2">Always on</td><td colspan="2">Always on</td><td colspan="2">Always on</td><td colspan="2">Always on</td></tr>
+<tr class="cost"><td>AED per brand, excluding VAT</td><td>14,000</td><td>168,000</td><td>14,000</td><td>168,000</td><td>14,000</td><td>168,000</td><td>7,600</td><td>91,200</td></tr>
+</tbody></table>
+<div class="adhoc"><div class="k">Ad hoc rate card<br><span>Booked when needed, outside the retainer</span></div>
+<div><div class="h">Event coverage, daily</div><p>Story coverage and a recap video, per event day.</p><b>AED 4,600</b></div>
+<div><div class="h">Event coverage, two day plan</div><p>Story coverage, a recap video, and event static and video content.</p><b>AED 22,880</b></div></div>
+<p class="small foot">Excluding VAT. Props, permits, models, influencers and other third party costs are billed separately.</p></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">28 / 29</span></footer>
+<div class="prog"><i style="width:96.55%"></i></div></section><section class="slide t-ink cover" id="s29">
+<header class="run"><span>AGMC <em>Social proposal</em></span><span></span></header>
+<div class="body"><div class="ph cover-ph"><img alt="" src="images/18_0bed86c2.webp" style="object-position:50% 50%"></div><div class="cover-shade"></div>
+<div class="cover-txt"><h1 class="thanks">Thank you.</h1><div class="cover-place">Serviceplan Middle East for AGMC</div></div><div class="horizon"></div></div>
+<footer class="run"><span>Serviceplan Middle East</span><span class="pg">29 / 29</span></footer>
+<div class="prog"><i style="width:100.00%"></i></div></section></main><script>(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),cur=0,b=document.body;
+var links=[].slice.call(document.querySelectorAll('.topnav a'));
+function chapterOf(i){var c=-1;for(var k=0;k<=i;k++){if(S[k].dataset.ch!=null)c=+S[k].dataset.ch}return c}
+function mark(i){var c=chapterOf(i);links.forEach(function(a,k){a.classList.toggle('on',k===c)})}
+links.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();var t=S.filter(function(s){return s.dataset.ch==k})[0];if(!t)return;var i=S.indexOf(t);if(b.classList.contains('present'))show(i);else t.scrollIntoView({behavior:'smooth'})})});
+function show(i){cur=Math.max(0,Math.min(S.length-1,i));S.forEach(function(s,k){s.classList.toggle('cur',k===cur)});mark(cur)}
+document.getElementById('present').addEventListener('click',function(){b.classList.add('present');var y=window.scrollY,best=0;S.forEach(function(s,k){if(s.offsetTop-80<=y)best=k});show(best);if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){})});
+document.addEventListener('keydown',function(e){if(!b.classList.contains('present'))return;if(['ArrowRight','ArrowDown','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();show(cur+1)}else if(['ArrowLeft','ArrowUp','PageUp'].indexOf(e.key)>-1){e.preventDefault();show(cur-1)}else if(e.key==='Escape'){b.classList.remove('present');S[cur].scrollIntoView()}});
+document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&b.classList.contains('present')){b.classList.remove('present');S[cur].scrollIntoView()}});
+document.addEventListener('click',function(e){if(b.classList.contains('present')&&e.target.closest('.slide'))show(cur+(e.clientX>innerWidth/2?1:-1))});
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting&&!b.classList.contains('present'))mark(S.indexOf(en.target));var v=en.target.querySelectorAll('video');v.forEach(function(x){en.isIntersecting?x.play().catch(function(){}):x.pause()})})},{threshold:.5});S.forEach(function(s){io.observe(s)})}
+})();
+</script><script>(function(){var b=document.body,g=document.getElementById('gate'),H='f15a1c3a8dd8b4b2b8b3b8f1b1e0a7f6';
+function open(){g.remove();b.classList.remove('locked')}
+try{if(sessionStorage.getItem('agmc-ok')==='1'){open();return}}catch(e){}
+document.getElementById('gf').addEventListener('submit',function(e){e.preventDefault();var v=document.getElementById('pw').value.trim().toLowerCase();
+crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)).then(function(d){var h=[].map.call(new Uint8Array(d),function(x){return('0'+x.toString(16)).slice(-2)}).join('');
+if(h==='06c20e3fb0d261208540c9ded490d91c9e8e070e701f0f706dd70e94bad55cda'){try{sessionStorage.setItem('agmc-ok','1')}catch(e){}open()}else{document.getElementById('ge').textContent='That password is not right.'}})})})();</script></body></html>
